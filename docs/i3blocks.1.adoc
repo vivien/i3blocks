@@ -30,6 +30,15 @@ By default only fatal errors are shown in the status bar.
 Passing this option once will show error messages as well.
 Using *-vv* and more will show more debug output on standard error.
 
+*-V*::
+output version information
+
+*-o* _OUTPUT_::
+force a specific output format. 
+Currently only the -o term is understood, which forces terminal printing. 
+Any other value defaults to the i3bar JSON format.
+
+
 == CONFIGURATION
 
 {progname} must be defined as the status line command of the *bar* block described in your i3(1) configuration file:
